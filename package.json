@@ -54,7 +54,7 @@
     "nrf-intel-hex": "^1.4.0"
   },
   "devDependencies": {
-    "@microbit/eslint-config": "^0.2.1",
+    "@microbit/eslint-config": "^0.3.0",
     "@types/node": "^24.0.0",
     "eslint": "^10.0.0",
     "prettier": "~2.0.5",
